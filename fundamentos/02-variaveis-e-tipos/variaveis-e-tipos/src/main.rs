@@ -3,10 +3,12 @@
 
 mod dados_compostos;
 mod dados_primitivos;
+mod funcoes;
 
 fn main() {
     dados_compostos::compound_data_types();
     dados_primitivos::data_types();
+    funcoes::principal();
     let mut x: i32 = 10; // signed com sinal, aceita numeros positivos, negativos e zero.
     let y: u32 = 8; //unsigned sem sinal, aceita apenas numero positivos e zero sem possibilidade de numeros negativos, se fosse -8 daria erro de compilacao 
     let z: f64 = 3.1415; // float 
